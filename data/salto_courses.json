@@ -526,6 +526,26 @@
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/path-to-success.15583"
   },
   {
+    "title": "Story to Market: Looking for 3 partners for EIT Culture & Creativity CPD call in audiovisual media",
+    "source": "otlas",
+    "category": "strategic_partnership",
+    "categories": [
+      "strategic_partnership"
+    ],
+    "activity_type": "Strategic Partnerships",
+    "dates_found": [
+      "2026-12-20",
+      "2027-06-01",
+      "2028-11-30"
+    ],
+    "application_deadline": "2026-12-20",
+    "application_deadline_iso": "2026-12-20",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/story-to-market-looking-for-3-partners-for-eit-culture-creativity-cpd-call-in-audiovisual-media.20855"
+  },
+  {
     "title": "ToT-Ally ok – A long term, practice-based Training of Trainers with diverse abilities",
     "source": "salto",
     "category": "training_course",
@@ -1765,8 +1785,8 @@
     ],
     "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
     "dates_found": [
-      "2026-11-26",
-      "2028-11-26"
+      "2026-02-26",
+      "2028-02-26"
     ],
     "application_deadline": "",
     "application_deadline_iso": "",
