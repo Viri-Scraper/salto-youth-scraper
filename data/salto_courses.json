@@ -1,37 +1,5 @@
 [
   {
-    "title": "Sport for Inclusion: A Partnership-Building Activity for Erasmus+ Projects UK & EU",
-    "source": "salto",
-    "category": "partnership_building",
-    "categories": [
-      "partnership_building"
-    ],
-    "activity_type": "partnership-building activity",
-    "dates_found": [],
-    "application_deadline": "8 December 2026",
-    "application_deadline_iso": "2026-12-08",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/sport-for-inclusion-a-partnership-building-activity-for-erasmus-projects-uk-eu.15560"
-  },
-  {
-    "title": "Supporting Volunteers Beyond the Project | Mentoring for Impact 2026 Mentoring under Construction Intensive Workshop",
-    "source": "salto",
-    "category": "e_learning",
-    "categories": [
-      "e_learning"
-    ],
-    "activity_type": "e-learning",
-    "dates_found": [],
-    "application_deadline": "8 December 2026",
-    "application_deadline_iso": "2026-12-08",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/supporting-volunteers-beyond-the-project-mentoring-for-impact-2026-mentoring-under-construction-intensive-workshop.15578"
-  },
-  {
     "title": "From Skills to Opportunities: Make Your Skills Visible with HEIDI (Free Online Webinar)",
     "source": "salto",
     "category": "seminar",
@@ -1188,25 +1156,6 @@
     "eligibility_reason": "netherlands_explicitly_listed",
     "eligibility_type": "organisation_partner",
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/books-without-borders.19637"
-  },
-  {
-    "title": "Born Equal",
-    "source": "otlas",
-    "category": "other",
-    "categories": [
-      "other"
-    ],
-    "activity_type": "Other",
-    "dates_found": [
-      "2025-07-01",
-      "2029-08-01"
-    ],
-    "application_deadline": "",
-    "application_deadline_iso": "",
-    "netherlands_eligible": true,
-    "eligibility_reason": "netherlands_explicitly_listed",
-    "eligibility_type": "organisation_partner",
-    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/born-equal.18904"
   },
   {
     "title": "Cameroonian partner for Erasmus+ Capacity Building in the field of Youth – Sub-Saharan Africa (2027)",
