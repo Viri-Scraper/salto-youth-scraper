@@ -1,69 +1,5 @@
 [
   {
-    "title": "2EthiC-Con: Ethical Conversation – From Opinion to Dialogue",
-    "source": "salto",
-    "category": "training_course",
-    "categories": [
-      "training_course"
-    ],
-    "activity_type": "training course",
-    "dates_found": [],
-    "application_deadline": "13 December 2026",
-    "application_deadline_iso": "2026-12-13",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/2ethic-con-ethical-conversation-from-opinion-to-dialogue.15576"
-  },
-  {
-    "title": "Egal'Asso: Gender Equality in Associations",
-    "source": "salto",
-    "category": "seminar",
-    "categories": [
-      "seminar"
-    ],
-    "activity_type": "seminar",
-    "dates_found": [],
-    "application_deadline": "13 December 2026",
-    "application_deadline_iso": "2026-12-13",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/egal-asso-gender-equality-in-associations.15607"
-  },
-  {
-    "title": "Financial Education - Money Matters: Take Control of Your Financial Future",
-    "source": "salto",
-    "category": "conference",
-    "categories": [
-      "conference"
-    ],
-    "activity_type": "conference - symposium - forum",
-    "dates_found": [],
-    "application_deadline": "13 December 2026",
-    "application_deadline_iso": "2026-12-13",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/financial-education-money-matters-take-control-of-your-financial-future.15551"
-  },
-  {
-    "title": "Unwrap Your Year: A Little Gift of Reflection to Yourself",
-    "source": "salto",
-    "category": "e_learning",
-    "categories": [
-      "e_learning"
-    ],
-    "activity_type": "e-learning",
-    "dates_found": [],
-    "application_deadline": "13 December 2026",
-    "application_deadline_iso": "2026-12-13",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/unwrap-your-year-a-little-gift-of-reflection-to-yourself.15590"
-  },
-  {
     "title": "DİGİTAL RENAİSSANCE",
     "source": "otlas",
     "category": "strategic_partnership",
@@ -379,6 +315,26 @@
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/generations-together-training-course-on-strengthening-solidarity-through-youth-work.15550"
   },
   {
+    "title": "KA210 SCH Pre School Education Staff Mobility on Natural Heritage",
+    "source": "otlas",
+    "category": "strategic_partnership",
+    "categories": [
+      "strategic_partnership"
+    ],
+    "activity_type": "Strategic Partnerships",
+    "dates_found": [
+      "2026-12-31",
+      "2027-07-01",
+      "2028-09-01"
+    ],
+    "application_deadline": "2026-12-31",
+    "application_deadline_iso": "2026-12-31",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ka210-sch-pre-school-education-staff-mobility-on-natural-heritage.21008"
+  },
+  {
     "title": "KA210-YOU- Small-scale partnerships",
     "source": "otlas",
     "category": "strategic_partnership",
@@ -413,6 +369,28 @@
     "eligibility_reason": "erasmus_programme_countries",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/systemic-education-intuition-in-youth-work-with-martijn-meima.15571"
+  },
+  {
+    "title": "LITTLE VOICES",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking",
+      "strategic_partnership",
+      "capacity_building"
+    ],
+    "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
+    "dates_found": [
+      "2027-01-03",
+      "2027-11-01",
+      "2029-04-30"
+    ],
+    "application_deadline": "2027-01-03",
+    "application_deadline_iso": "2027-01-03",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/little-voices.21004"
   },
   {
     "title": "Our Feelings Deck: Training of Facilitators",
@@ -1455,6 +1433,27 @@
     "eligibility_reason": "netherlands_explicitly_listed",
     "eligibility_type": "organisation_partner",
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/give-hope-to-the-voiceless-children-in-kenya.9857"
+  },
+  {
+    "title": "Green Towers Behind Prison",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking",
+      "strategic_partnership",
+      "capacity_building"
+    ],
+    "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
+    "dates_found": [
+      "2026-12-14",
+      "2027-03-15"
+    ],
+    "application_deadline": "",
+    "application_deadline_iso": "",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/green-towers-behind-prison.21007"
   },
   {
     "title": "GREEN-WATER-TURKEY: Youth-Led Source Separation and Circular Water Management in Massive Campuses",
