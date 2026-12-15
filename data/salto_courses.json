@@ -180,22 +180,6 @@
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/europe-talks-solidarity-why-does-solidarity-matter-today-and-what-might-a-society-look-like-if-solidarity-were-a-central-value.15609"
   },
   {
-    "title": "INCLUDE – A Study Visit on Inclusive Non-Formal Education and Peer Learning",
-    "source": "salto",
-    "category": "training_course",
-    "categories": [
-      "training_course"
-    ],
-    "activity_type": "training course",
-    "dates_found": [],
-    "application_deadline": "20 December 2026",
-    "application_deadline_iso": "2026-12-20",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/include-a-study-visit-on-inclusive-non-formal-education-and-peer-learning.15620"
-  },
-  {
     "title": "Minds open: culture of observation and evaluation for change, 01.03.–07.03.2027 | Weimar (Germany) & 28.06.–04.07.2027 | Tauchen (Austria)",
     "source": "salto",
     "category": "training_course",
@@ -335,7 +319,7 @@
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ka210-sch-pre-school-education-staff-mobility-on-natural-heritage.21008"
   },
   {
-    "title": "KA210-YOU- Small-scale partnerships",
+    "title": "Learn by Competition! (KA210-YOU- Small-scale partnerships)",
     "source": "otlas",
     "category": "strategic_partnership",
     "categories": [
@@ -352,7 +336,7 @@
     "netherlands_eligible": true,
     "eligibility_reason": "netherlands_explicitly_listed",
     "eligibility_type": "organisation_partner",
-    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ka210-you-small-scale-partnerships.20887"
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/learn-by-competition-ka210-you-small-scale-partnerships.20887"
   },
   {
     "title": "Systemic Education: Intuition in Youth Work with Martijn Meima",
@@ -369,28 +353,6 @@
     "eligibility_reason": "erasmus_programme_countries",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/systemic-education-intuition-in-youth-work-with-martijn-meima.15571"
-  },
-  {
-    "title": "LITTLE VOICES",
-    "source": "otlas",
-    "category": "training_and_networking",
-    "categories": [
-      "training_and_networking",
-      "strategic_partnership",
-      "capacity_building"
-    ],
-    "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
-    "dates_found": [
-      "2027-01-03",
-      "2027-11-01",
-      "2029-04-30"
-    ],
-    "application_deadline": "2027-01-03",
-    "application_deadline_iso": "2027-01-03",
-    "netherlands_eligible": true,
-    "eligibility_reason": "netherlands_explicitly_listed",
-    "eligibility_type": "organisation_partner",
-    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/little-voices.21004"
   },
   {
     "title": "Our Feelings Deck: Training of Facilitators",
@@ -471,6 +433,24 @@
     "eligibility_reason": "erasmus_programme_countries",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/equal-ground-q2-access-to-education-employment-beyond-access-towards-opportunity.15572"
+  },
+  {
+    "title": "From sex education to social change",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking"
+    ],
+    "activity_type": "Training And Networking",
+    "dates_found": [
+      "2027-01-10"
+    ],
+    "application_deadline": "2027-01-10",
+    "application_deadline_iso": "2027-01-10",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/from-sex-education-to-social-change.20039"
   },
   {
     "title": "COACH-EX Miroslava – Erasmus+ Sport KA182 Football Coaches Exchange",
@@ -714,6 +694,28 @@
     "eligibility_reason": "netherlands_explicitly_listed",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/techne-immersive-practices-techniques-and-creative-tools-immersion-lab.15611"
+  },
+  {
+    "title": "LITTLE VOICES",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking",
+      "strategic_partnership",
+      "capacity_building"
+    ],
+    "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
+    "dates_found": [
+      "2027-02-05",
+      "2027-11-01",
+      "2029-04-30"
+    ],
+    "application_deadline": "2027-02-05",
+    "application_deadline_iso": "2027-02-05",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/little-voices.21004"
   },
   {
     "title": "Draw your Voice",
@@ -1435,6 +1437,27 @@
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/give-hope-to-the-voiceless-children-in-kenya.9857"
   },
   {
+    "title": "Green Skills Beyond Bars",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking",
+      "strategic_partnership",
+      "capacity_building"
+    ],
+    "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
+    "dates_found": [
+      "2026-12-14",
+      "2027-11-15"
+    ],
+    "application_deadline": "",
+    "application_deadline_iso": "",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/green-skills-beyond-bars.21023"
+  },
+  {
     "title": "Green Towers Behind Prison",
     "source": "otlas",
     "category": "training_and_networking",
@@ -1446,7 +1469,7 @@
     "activity_type": "Training And Networking, Strategic Partnerships, Capacity Building",
     "dates_found": [
       "2026-12-14",
-      "2027-03-15"
+      "2027-11-15"
     ],
     "application_deadline": "",
     "application_deadline_iso": "",
@@ -1610,6 +1633,24 @@
     "eligibility_reason": "netherlands_explicitly_listed",
     "eligibility_type": "organisation_partner",
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ka154-voices-across-borders-youth-memory-participation.19621"
+  },
+  {
+    "title": "Let's Talk About Migrants in Europe: Youth Dialogue for Belonging and Civic Participation",
+    "source": "otlas",
+    "category": "decision_makers",
+    "categories": [
+      "decision_makers",
+      "transnational_youth_initiative",
+      "training_and_networking"
+    ],
+    "activity_type": "Meetings Between Young People And Decision-Makers, Transnational Youth Initiatives, Training And Networking",
+    "dates_found": [],
+    "application_deadline": "",
+    "application_deadline_iso": "",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/let-s-talk-about-migrants-in-europe-youth-dialogue-for-belonging-and-civic-participation.20883"
   },
   {
     "title": "Looking for an experienced EU partner to co-create and write a new project proposal",
