@@ -144,6 +144,24 @@
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/connecting-communities-shaping-belonging-migration-participation-and-diverse-forms-of-expression.15631"
   },
   {
+    "title": "Menopause",
+    "source": "otlas",
+    "category": "strategic_partnership",
+    "categories": [
+      "strategic_partnership"
+    ],
+    "activity_type": "Strategic Partnerships",
+    "dates_found": [
+      "2026-12-28"
+    ],
+    "application_deadline": "2026-12-28",
+    "application_deadline_iso": "2026-12-28",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/menopause.21077"
+  },
+  {
     "title": "Degrowth Games Lab TC #1 - training course for degrowth educators",
     "source": "salto",
     "category": "training_course",
@@ -242,6 +260,38 @@
     "eligibility_reason": "netherlands_explicitly_listed",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/our-feelings-deck-training-of-facilitators.15483"
+  },
+  {
+    "title": "REFRAME Women in Sport - Final Conference",
+    "source": "salto",
+    "category": "conference",
+    "categories": [
+      "conference"
+    ],
+    "activity_type": "conference - symposium - forum",
+    "dates_found": [],
+    "application_deadline": "5 January 2027",
+    "application_deadline_iso": "2027-01-05",
+    "netherlands_eligible": true,
+    "eligibility_reason": "erasmus_programme_countries",
+    "eligibility_type": "participant",
+    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/reframe-women-in-sport-final-conference.15661"
+  },
+  {
+    "title": "Grantings & Greetings: Capacity Building Training Course for Youth Workers",
+    "source": "salto",
+    "category": "training_course",
+    "categories": [
+      "training_course"
+    ],
+    "activity_type": "training course",
+    "dates_found": [],
+    "application_deadline": "8 January 2027",
+    "application_deadline_iso": "2027-01-08",
+    "netherlands_eligible": true,
+    "eligibility_reason": "erasmus_programme_countries",
+    "eligibility_type": "participant",
+    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/grantings-greetings-capacity-building-training-course-for-youth-workers.15660"
   },
   {
     "title": "Path to Success",
@@ -374,6 +424,22 @@
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/idea-development-research-policy-co-creation-online-training-of-trainers-on-structured-dialogue.15644"
   },
   {
+    "title": "Youth Empowerment through Role Models (YERM) - Final Conference on line",
+    "source": "salto",
+    "category": "conference",
+    "categories": [
+      "conference"
+    ],
+    "activity_type": "conference - symposium - forum",
+    "dates_found": [],
+    "application_deadline": "14 January 2027",
+    "application_deadline_iso": "2027-01-14",
+    "netherlands_eligible": true,
+    "eligibility_reason": "erasmus_programme_countries",
+    "eligibility_type": "participant",
+    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/youth-empowerment-through-role-models-yerm-final-conference-on-line.15658"
+  },
+  {
     "title": "COACH-EX Miroslava – Erasmus+ Sport KA182 Football Coaches Exchange",
     "source": "otlas",
     "category": "training_and_networking",
@@ -460,6 +526,22 @@
     "eligibility_reason": "erasmus_programme_countries",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/beyond-the-distance-empowering-rural-youth-through-inclusive-and-participatory-youth-work.15490"
+  },
+  {
+    "title": "RISE - Raising Inclusion, Safety and Equality",
+    "source": "salto",
+    "category": "training_course",
+    "categories": [
+      "training_course"
+    ],
+    "activity_type": "training course",
+    "dates_found": [],
+    "application_deadline": "18 January 2027",
+    "application_deadline_iso": "2027-01-18",
+    "netherlands_eligible": true,
+    "eligibility_reason": "erasmus_programme_countries",
+    "eligibility_type": "participant",
+    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/rise-raising-inclusion-safety-and-equality.15656"
   },
   {
     "title": "Future in Focus - Strengthening Young People's Trust, Hope and Agency for the Future",
