@@ -384,6 +384,26 @@
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/coach-ex-miroslava-erasmus-sport-ka182-football-coaches-exchange.20805"
   },
   {
+    "title": "CyberWell: Building Safe, Inclusive and AI-Ready Schools",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking"
+    ],
+    "activity_type": "Training And Networking",
+    "dates_found": [
+      "2027-01-15",
+      "2027-11-08",
+      "2029-05-08"
+    ],
+    "application_deadline": "2027-01-15",
+    "application_deadline_iso": "2027-01-15",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/cyberwell-building-safe-inclusive-and-ai-ready-schools.21109"
+  },
+  {
     "title": "Learning Music And Rhythm Based Tapping For Emotional Regulation",
     "source": "otlas",
     "category": "training_and_networking",
@@ -841,6 +861,26 @@
     "eligibility_reason": "erasmus_programme_countries",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/from-uncertainty-to-action-ii.15628"
+  },
+  {
+    "title": "Safe Minds, Safe Classrooms: Emotional Literacy Against Bullying (SMSC)",
+    "source": "otlas",
+    "category": "training_and_networking",
+    "categories": [
+      "training_and_networking"
+    ],
+    "activity_type": "Training And Networking",
+    "dates_found": [
+      "2027-03-01",
+      "2027-09-01",
+      "2028-12-15"
+    ],
+    "application_deadline": "2027-03-01",
+    "application_deadline_iso": "2027-03-01",
+    "netherlands_eligible": true,
+    "eligibility_reason": "netherlands_explicitly_listed",
+    "eligibility_type": "organisation_partner",
+    "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/safe-minds-safe-classrooms-emotional-literacy-against-bullying-smsc.21097"
   },
   {
     "title": "Stories that Build Community",
