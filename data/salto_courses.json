@@ -52,6 +52,22 @@
     "url": "https://www.salto-youth.net/tools/otlas-partner-finding/project/ka210-sch-pre-school-education-staff-mobility-on-natural-heritage.21008"
   },
   {
+    "title": "ROOTS - Growing Inclusion Through Non-Formal Learning",
+    "source": "salto",
+    "category": "training_course",
+    "categories": [
+      "training_course"
+    ],
+    "activity_type": "training course",
+    "dates_found": [],
+    "application_deadline": "31 December 2026",
+    "application_deadline_iso": "2026-12-31",
+    "netherlands_eligible": true,
+    "eligibility_reason": "erasmus_programme_countries",
+    "eligibility_type": "participant",
+    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/roots-growing-inclusion-through-non-formal-learning.15554"
+  },
+  {
     "title": "Systemic Education: Intuition in Youth Work with Martijn Meima",
     "source": "salto",
     "category": "e_learning",
@@ -1095,22 +1111,6 @@
     "eligibility_reason": "erasmus_programme_countries",
     "eligibility_type": "participant",
     "url": "https://www.salto-youth.net/tools/european-training-calendar/training/from-lived-experience-to-opportunity-knowledge-and-action-european-dialogue-capacity-building-forum-2027.15346"
-  },
-  {
-    "title": "ROOTS - Growing Inclusion Through Non-Formal Learning",
-    "source": "salto",
-    "category": "training_course",
-    "categories": [
-      "training_course"
-    ],
-    "activity_type": "training course",
-    "dates_found": [],
-    "application_deadline": "15 March 2027",
-    "application_deadline_iso": "2027-03-15",
-    "netherlands_eligible": true,
-    "eligibility_reason": "erasmus_programme_countries",
-    "eligibility_type": "participant",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/roots-growing-inclusion-through-non-formal-learning.15554"
   },
   {
     "title": "Digital skills and youth employability for a brighter future in burundi",
